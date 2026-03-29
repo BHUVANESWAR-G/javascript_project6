@@ -1,0 +1,26 @@
+<h1>To Do List</h1>
+<input id="inputs">
+<button onclick="add()">Add</button>
+<ul id="list-container"></ul>
+
+<script>
+    var entered_data = document.getElementById("inputs")
+    var ul = document.getElementById("list-container")
+    
+    
+    function add()
+    {   
+        var listitem = document.createElement("li")
+        
+        listitem.innerHTML = entered_data.value + " <button onclick='del(event)'>Delete</button>"
+        
+        ul.append(listitem) 
+    }
+
+    function del()
+    {
+        event.target.parentElement.remove()
+    }
+
+
+</script>
